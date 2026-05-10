@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Profile Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 Student Profile"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <!-- Student Name -->
+            <TextView
+                android:id="@+id/tvStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📝 Name: "
+                android:textSize="18sp"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Student ID -->
+            <TextView
+                android:id="@+id/tvStudentId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎓 ID: "
+                android:textSize="18sp"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Department -->
+            <TextView
+                android:id="@+id/tvStudentDept"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📚 Department: "
+                android:textSize="18sp"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Year -->
+            <TextView
+                android:id="@+id/tvStudentYear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📅 Year: "
+                android:textSize="18sp"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Language Preference -->
+            <TextView
+                android:id="@+id/tvStudentLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌐 Preferred Language: "
+                android:textSize="18sp"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+        <!-- Font Size Info -->
+        <TextView
+            android:id="@+id/tvFontSizeInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔤 Current Font Size: "
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="#E3F2FD"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⬅ Back to Settings"
+            android:backgroundTint="#2196F3"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</ScrollView>
